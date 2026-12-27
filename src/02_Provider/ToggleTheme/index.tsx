@@ -1,5 +1,5 @@
-import ThemeProvider from "../contexts/ThemeProvider";
-import ThemedButton from "../components/ThemedButton";
+import ThemeProvider from "./contexts/ThemeProvider";
+import ThemedButton from "./components/ThemedButton";
 
 function ToggleTheme() {
   return (
