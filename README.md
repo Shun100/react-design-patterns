@@ -4,7 +4,7 @@
 
 - **01. HOC** (⚠️deprecated)
   - Hooksが登場してから、ほぼ使用機会が無くなっているので覚えなくて良い。
-- **02. Provider**
+- **02. Provider** (❗important)
   - Context APIなどを利用して、コンポーネントツリーの上位から下位に状態や関数を共有する。
   - Prop Drillingを防ぐためのデザインパターン。
 - **03. Presentation and Container** (❗important)
